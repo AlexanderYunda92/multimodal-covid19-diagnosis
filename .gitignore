@@ -1,0 +1,27 @@
+# Confidential participant-level data and metadata
+Database/
+**/Database/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.dcm
+*.dicom
+# Results, participant-level predictions and trained models
+Multimodal_Results/
+**/Multimodal_Results/
+results/
+outputs/
+*.joblib
+*.pkl
+*.pickle
+# Notebook checkpoints, caches, environments
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db

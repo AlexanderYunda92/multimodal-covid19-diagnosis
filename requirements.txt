@@ -1,0 +1,8 @@
+# Versions observed in original notebook outputs; use a Python 3.10 environment.
+numpy==1.23.5
+pandas==1.5.3
+scikit-learn==1.2.1
+matplotlib
+joblib
+jupyterlab
+ipython
